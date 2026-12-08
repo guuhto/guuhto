@@ -78,13 +78,12 @@
 ```console
 $ git status
 On branch main
-Your branch is ahead of 'origin/main' by 17 commits.
+Your branch is ahead of 'origin/main' by 15 commits.
 
 Changes not staged for commit:
   modified:   nixos-config/   # add linuxtoys
-  modified:   guuhto/         # Update technology icons in README
 
-# last 30 days · refreshed 2026-12-07 18:18 UTC
+# last 30 days · refreshed 2026-12-08 17:35 UTC
 ```
 <!--END_SECTION:status-->
 
