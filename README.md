@@ -78,12 +78,12 @@
 ```console
 $ git status
 On branch main
-Your branch is ahead of 'origin/main' by 10 commits.
+Your branch is ahead of 'origin/main' by 5 commits.
 
 Changes not staged for commit:
   modified:   nixos-config/   # add linuxtoys
 
-# last 30 days · refreshed 2026-12-11 22:47 UTC
+# last 30 days · refreshed 2026-12-12 21:28 UTC
 ```
 <!--END_SECTION:status-->
 
