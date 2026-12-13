@@ -83,7 +83,7 @@ Your branch is ahead of 'origin/main' by 5 commits.
 Changes not staged for commit:
   modified:   nixos-config/   # add linuxtoys
 
-# last 30 days · refreshed 2026-12-12 21:28 UTC
+# last 30 days · refreshed 2026-12-13 20:49 UTC
 ```
 <!--END_SECTION:status-->
 
